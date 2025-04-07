@@ -8,4 +8,5 @@ Nombre y referencia de los alumnos:
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metología Scrum.
 
 Nuestras principales fuentes bibliográficas son:
-[Enlace a libro scrum:](scrum_master.pdf)
+
+Enlace a libro scrum: [enlace](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK)
