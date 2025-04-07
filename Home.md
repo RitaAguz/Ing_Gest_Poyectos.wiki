@@ -9,4 +9,4 @@ Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a compr
 
 Nuestras principales fuentes bibliográficas son:
 
-Enlace a libro scrum: [enlace](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK)
+Enlace a libro scrum: [SCRUM Master](https://www.scrummanager.com/bok/index.php?title=Scrum_Manager_BoK)
